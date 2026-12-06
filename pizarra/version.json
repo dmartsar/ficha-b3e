@@ -1,10 +1,8 @@
 {
-  "version": "1.57.0",
+  "version": "1.58.0",
   "fecha": "2026-12-06",
   "notas": [
-    "Un solo botón «Sincronizar» que usa la copia más reciente del otro dispositivo, pedido por el autor el 06/12/2026. Sustituye a «Guardar sola la copia en una carpeta» (1.56.0).",
-    "Ordenador (Edge o Chrome): se elige una vez la carpeta de sincronización (por ejemplo, en Google Drive). Al abrir la ficha, al pulsar «Sincronizar» y cada vez que algo cambia, la pizarra une la copia más reciente del otro dispositivo (si es nueva) y deja al día la suya. Si el otro dispositivo usa el mismo PIN, no lo pregunta.",
-    "Móvil: «Sincronizar» abre el selector; se pueden marcar varias copias y se usa la más reciente que no sea del propio móvil.",
-    "Cada dispositivo guarda su copia con su nombre (`pizarra_sincronizar_pc-…` o `_movil-…`), con la fecha de guardado sin cifrar para elegir la más reciente; el contenido sigue cifrado."
+    "«Conectar Google Drive» en la app (versión online o instalada, pensado para el móvil), pedido por el autor el 06/12/2026: «Sincronizar» busca en Drive la copia más reciente del otro dispositivo, la une si es nueva y sube la de este dispositivo a la misma carpeta; al abrir la ficha y al cambiar algo lo hace solo mientras dura la sesión de Google (una hora).",
+    "Servicio externo nuevo, solo al conectar: Google Identity Services (accounts.google.com) y la API de Google Drive (www.googleapis.com), con permisos de lectura de Drive y de los archivos que crea la pizarra. Solo viajan las copias cifradas con el PIN. Se activa cuando se configura `window.PIZARRA_GOOGLE_CLIENT_ID`; vacío, no aparece."
   ]
 }
