@@ -1,9 +1,8 @@
 {
-  "version": "1.55.0",
+  "version": "1.56.0",
   "fecha": "2026-12-06",
   "notas": [
-    "«Sincronizar el PC y el móvil» en Mi ficha privada: «Guardar copia para sincronizar» y «Sincronizar con una copia». Une ficha privada (datos, equipo, inmersiones, titulaciones con sus archivos), plan de la jornada, fichas del grupo y puntos propios de dos dispositivos, pedido por el autor el 06/12/2026 (fusionar mediante una copia, sin servicios externos; ficha privada y planes con fichas del grupo).",
-    "La copia va cifrada con el PIN de la ficha (AES-GCM) porque lleva datos de salud del grupo.",
-    "Reglas de unión en `PizarraCalc.fusionarFicha`, `fusionarPlan` y `fusionarPuntos`, con pruebas: listas sin repetir, borrados respetados (`lib.borrados`, `titBorradas`, `fitQuitados`), dato distinto → gana el más reciente (`mod`), plan entero el más reciente."
+    "«Guardar sola la copia en una carpeta» (Sincronizar el PC y el móvil), solo en el ordenador con Edge o Chrome: se elige una vez el archivo, por ejemplo en «Mi unidad» de Google Drive, y la pizarra vuelve a guardar ahí la copia para sincronizar (cifrada con el PIN) cada vez que cambian la ficha o el plan con la ficha abierta. En el móvil basta con «Sincronizar con una copia» y elegir ese archivo. Pedido por el autor el 06/12/2026 (opción intermedia: sin cuenta de Google ni servicios nuevos).",
+    "Usa la API de acceso a archivos del navegador; el permiso caduca al cerrar el navegador y entonces sale «Reanudar el guardado automático». «Dejar de guardar sola» lo desactiva."
   ]
 }
