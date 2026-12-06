@@ -1,8 +1,10 @@
 {
-  "version": "1.56.0",
+  "version": "1.57.0",
   "fecha": "2026-12-06",
   "notas": [
-    "«Guardar sola la copia en una carpeta» (Sincronizar el PC y el móvil), solo en el ordenador con Edge o Chrome: se elige una vez el archivo, por ejemplo en «Mi unidad» de Google Drive, y la pizarra vuelve a guardar ahí la copia para sincronizar (cifrada con el PIN) cada vez que cambian la ficha o el plan con la ficha abierta. En el móvil basta con «Sincronizar con una copia» y elegir ese archivo. Pedido por el autor el 06/12/2026 (opción intermedia: sin cuenta de Google ni servicios nuevos).",
-    "Usa la API de acceso a archivos del navegador; el permiso caduca al cerrar el navegador y entonces sale «Reanudar el guardado automático». «Dejar de guardar sola» lo desactiva."
+    "Un solo botón «Sincronizar» que usa la copia más reciente del otro dispositivo, pedido por el autor el 06/12/2026. Sustituye a «Guardar sola la copia en una carpeta» (1.56.0).",
+    "Ordenador (Edge o Chrome): se elige una vez la carpeta de sincronización (por ejemplo, en Google Drive). Al abrir la ficha, al pulsar «Sincronizar» y cada vez que algo cambia, la pizarra une la copia más reciente del otro dispositivo (si es nueva) y deja al día la suya. Si el otro dispositivo usa el mismo PIN, no lo pregunta.",
+    "Móvil: «Sincronizar» abre el selector; se pueden marcar varias copias y se usa la más reciente que no sea del propio móvil.",
+    "Cada dispositivo guarda su copia con su nombre (`pizarra_sincronizar_pc-…` o `_movil-…`), con la fecha de guardado sin cifrar para elegir la más reciente; el contenido sigue cifrado."
   ]
 }
