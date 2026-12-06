@@ -1,7 +1,9 @@
 {
-  "version": "1.54.0",
-  "fecha": "2026-11-21",
+  "version": "1.55.0",
+  "fecha": "2026-12-06",
   "notas": [
-    "«Traer de otra copia» (Mis titulaciones y certificados): pasa al móvil la documentación cargada en el PC (titulaciones con su PDF y su foto) desde una copia cifrada, sin sustituir la ficha del móvil. Pide el PIN de la copia, vuelve a cifrar los archivos con el de esta ficha y no repite las titulaciones que ya están."
+    "«Sincronizar el PC y el móvil» en Mi ficha privada: «Guardar copia para sincronizar» y «Sincronizar con una copia». Une ficha privada (datos, equipo, inmersiones, titulaciones con sus archivos), plan de la jornada, fichas del grupo y puntos propios de dos dispositivos, pedido por el autor el 06/12/2026 (fusionar mediante una copia, sin servicios externos; ficha privada y planes con fichas del grupo).",
+    "La copia va cifrada con el PIN de la ficha (AES-GCM) porque lleva datos de salud del grupo.",
+    "Reglas de unión en `PizarraCalc.fusionarFicha`, `fusionarPlan` y `fusionarPuntos`, con pruebas: listas sin repetir, borrados respetados (`lib.borrados`, `titBorradas`, `fitQuitados`), dato distinto → gana el más reciente (`mod`), plan entero el más reciente."
   ]
 }
