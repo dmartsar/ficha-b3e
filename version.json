@@ -1,8 +1,7 @@
 {
-  "version": "1.62.0",
+  "version": "1.62.1",
   "fecha": "2026-12-07",
   "notas": [
-    "Actualizaciones automáticas en la app online, pedido por el autor el 07/12/2026: comprueba `version.json` al abrirla, al volver a ella (como mucho cada 10 minutos) y cada media hora; si hay una versión nueva, actualiza el service worker y recarga al abrirse o al volver a la app, nunca con el foco en un campo. Mismo `version.json` que «Buscar actualizaciones» (1.31.0); no envía datos. La copia local del ordenador sigue avisando una vez al día y se actualiza con su acceso directo.",
-    "Service worker: las páginas se piden con `cache: no-cache` para no esperar a que caduque la caché HTTP de GitHub Pages."
+    "Google Drive: con el permiso `drive.file` la app solo puede reescribir archivos que creó ella. Si la copia con el nombre de este dispositivo la había subido otro programa, el `PATCH` devolvía 403 y la sincronización fallaba (visto en el móvil del autor el 07/12/2026). Ahora, con 403 o 404, crea una copia nueva y guarda su id. El aviso de error incluye el código de Google."
   ]
 }
