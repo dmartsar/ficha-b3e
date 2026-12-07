@@ -1,7 +1,8 @@
 {
-  "version": "1.60.0",
+  "version": "1.61.0",
   "fecha": "2026-12-07",
   "notas": [
-    "«Conectar Google Drive» activado en la app online, pedido por el autor el 07/12/2026 para que el PC (Windows y Linux) y el móvil compartan los mismos datos: se configura `window.PIZARRA_GOOGLE_CLIENT_ID` con el cliente OAuth web del proyecto de Google Cloud del autor (origen `https://dmartsar.github.io`). El servicio externo es el mismo que se describe en la 1.58.0."
+    "«Sincronizar» (carpeta del ordenador o Google Drive) une las copias de todos los demás dispositivos, una por dispositivo y de la más antigua a la más nueva, en lugar de solo la más reciente. Pedido por el autor el 07/12/2026: el PC de Windows, el de Linux y el móvil deben compartir los mismos datos.",
+    "Con Google Drive conectado, la app online busca en Drive el `fits.js` de «Mis inmersiones» y anota las inmersiones nuevas del reloj. Se descarga solo cuando cambia y se lee como JSON (`leerFitsJs`), sin ejecutarlo. Mismo servicio y permisos que en la 1.58.0."
   ]
 }
