@@ -1,8 +1,8 @@
 {
-  "version": "1.58.0",
-  "fecha": "2026-12-06",
+  "version": "1.59.0",
+  "fecha": "2026-12-07",
   "notas": [
-    "«Conectar Google Drive» en la app (versión online o instalada, pensado para el móvil), pedido por el autor el 06/12/2026: «Sincronizar» busca en Drive la copia más reciente del otro dispositivo, la une si es nueva y sube la de este dispositivo a la misma carpeta; al abrir la ficha y al cambiar algo lo hace solo mientras dura la sesión de Google (una hora).",
-    "Servicio externo nuevo, solo al conectar: Google Identity Services (accounts.google.com) y la API de Google Drive (www.googleapis.com), con permisos de lectura de Drive y de los archivos que crea la pizarra. Solo viajan las copias cifradas con el PIN. Se activa cuando se configura `window.PIZARRA_GOOGLE_CLIENT_ID`; vacío, no aparece."
+    "Importar inmersiones de Scubapro (Aladin y otros) desde el archivo `.logtrak` que guarda la app LogTRAK («Copia de seguridad»), pedido por el autor el 07/12/2026. Se anotan fecha, hora local, duración, profundidad máxima, temperatura mínima, mezcla y nombre del ordenador; las de apnea se saltan y las repetidas no se duplican.",
+    "Sin perfil: el registro detallado va en el formato propio del ordenador y no se descodifica. Se lee en el dispositivo; no hay servicio externo nuevo."
   ]
 }
