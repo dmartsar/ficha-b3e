@@ -1,8 +1,7 @@
 {
-  "version": "1.59.0",
+  "version": "1.60.0",
   "fecha": "2026-12-07",
   "notas": [
-    "Importar inmersiones de Scubapro (Aladin y otros) desde el archivo `.logtrak` que guarda la app LogTRAK («Copia de seguridad»), pedido por el autor el 07/12/2026. Se anotan fecha, hora local, duración, profundidad máxima, temperatura mínima, mezcla y nombre del ordenador; las de apnea se saltan y las repetidas no se duplican.",
-    "Sin perfil: el registro detallado va en el formato propio del ordenador y no se descodifica. Se lee en el dispositivo; no hay servicio externo nuevo."
+    "«Conectar Google Drive» activado en la app online, pedido por el autor el 07/12/2026 para que el PC (Windows y Linux) y el móvil compartan los mismos datos: se configura `window.PIZARRA_GOOGLE_CLIENT_ID` con el cliente OAuth web del proyecto de Google Cloud del autor (origen `https://dmartsar.github.io`). El servicio externo es el mismo que se describe en la 1.58.0."
   ]
 }
