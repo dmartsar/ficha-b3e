@@ -1,8 +1,8 @@
 {
-  "version": "1.61.0",
+  "version": "1.62.0",
   "fecha": "2026-12-07",
   "notas": [
-    "«Sincronizar» (carpeta del ordenador o Google Drive) une las copias de todos los demás dispositivos, una por dispositivo y de la más antigua a la más nueva, en lugar de solo la más reciente. Pedido por el autor el 07/12/2026: el PC de Windows, el de Linux y el móvil deben compartir los mismos datos.",
-    "Con Google Drive conectado, la app online busca en Drive el `fits.js` de «Mis inmersiones» y anota las inmersiones nuevas del reloj. Se descarga solo cuando cambia y se lee como JSON (`leerFitsJs`), sin ejecutarlo. Mismo servicio y permisos que en la 1.58.0."
+    "Actualizaciones automáticas en la app online, pedido por el autor el 07/12/2026: comprueba `version.json` al abrirla, al volver a ella (como mucho cada 10 minutos) y cada media hora; si hay una versión nueva, actualiza el service worker y recarga al abrirse o al volver a la app, nunca con el foco en un campo. Mismo `version.json` que «Buscar actualizaciones» (1.31.0); no envía datos. La copia local del ordenador sigue avisando una vez al día y se actualiza con su acceso directo.",
+    "Service worker: las páginas se piden con `cache: no-cache` para no esperar a que caduque la caché HTTP de GitHub Pages."
   ]
 }
