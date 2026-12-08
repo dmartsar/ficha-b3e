@@ -1,11 +1,13 @@
 {
-  "version": "1.62.2",
+  "version": "1.63.0",
   "fecha": "2026-12-08",
   "notas": [
-    "Sincronizar ya no pierde inmersiones ni documentos (aviso del autor el 08/12/2026: «me faltan inmersiones y no se graban bien los documentos»). Fallos corregidos en `fusionarFicha` y en la unión:",
-    "Borrar un duplicado (misma inmersión .fit o misma titulación por número) se llevaba también la que se conservaba, y con la titulación su PDF y su foto. Ahora lo borrado se respeta por id; por clave solo si en la otra copia no queda ninguna viva.",
-    "Dos inmersiones del mismo día y punto sin hora ni .fit (o dos apuntes de mantenimiento iguales) se fundían en una. Ahora se emparejan una a una.",
-    "Si la ficha dice que una titulación tiene PDF o foto pero el archivo no está guardado en ese navegador, se trae de la copia.",
-    "Las uniones van de una en una y se calculan sobre la ficha tal como está al terminar de copiar los archivos: lo que entra mientras tanto (inmersiones del reloj, un documento que se está guardando, una segunda sincronización) ya no se pisa."
+    "«Añadir desde archivo» reconoce el documento y rellena la ficha sola, pedido por el autor el 08/12/2026 (`PizarraCalc.leerDocumento`):",
+    "Certificado del seguro: compañía, póliza, fechas de vigencia y si cubre accidentes y responsabilidad civil (art. 18.4 RD 550/2020). Comprobado con un certificado real de AXA (Axasub); el número de póliza se toma antes del nombre del archivo si lo trae, porque el lector de PDF de la pizarra a veces añade un carácter suelto.",
+    "Reconocimiento médico: fecha, resultado (apto, con restricciones, no apto) y caducidad a un año. Patrones generales, sin comprobar con un certificado real en PDF.",
+    "Licencia federativa: número y fecha de fin. Patrones generales, sin comprobar.",
+    "Títulos de FEDAS: como antes (`leerCertificado`).",
+    "Fotos: se leen con el lector de texto del navegador si existe (`TextDetector`, solo en algunos Chrome y Edge); si no, se usan el tipo y las fechas del nombre del archivo, y se avisa de que hay que comprobarlo.",
+    "Rellena lo vacío y solo sustituye si el documento es más nuevo (renovación). Cada documento queda en «Mis titulaciones y certificados» con su fecha de caducidad, que sale en los avisos. Nunca guarda nombres ni DNI."
   ]
 }
