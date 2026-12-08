@@ -1,13 +1,8 @@
 {
-  "version": "1.63.0",
+  "version": "1.64.0",
   "fecha": "2026-12-08",
   "notas": [
-    "«Añadir desde archivo» reconoce el documento y rellena la ficha sola, pedido por el autor el 08/12/2026 (`PizarraCalc.leerDocumento`):",
-    "Certificado del seguro: compañía, póliza, fechas de vigencia y si cubre accidentes y responsabilidad civil (art. 18.4 RD 550/2020). Comprobado con un certificado real de AXA (Axasub); el número de póliza se toma antes del nombre del archivo si lo trae, porque el lector de PDF de la pizarra a veces añade un carácter suelto.",
-    "Reconocimiento médico: fecha, resultado (apto, con restricciones, no apto) y caducidad a un año. Patrones generales, sin comprobar con un certificado real en PDF.",
-    "Licencia federativa: número y fecha de fin. Patrones generales, sin comprobar.",
-    "Títulos de FEDAS: como antes (`leerCertificado`).",
-    "Fotos: se leen con el lector de texto del navegador si existe (`TextDetector`, solo en algunos Chrome y Edge); si no, se usan el tipo y las fechas del nombre del archivo, y se avisa de que hay que comprobarlo.",
-    "Rellena lo vacío y solo sustituye si el documento es más nuevo (renovación). Cada documento queda en «Mis titulaciones y certificados» con su fecha de caducidad, que sale en los avisos. Nunca guarda nombres ni DNI."
+    "La pizarra del ordenador añade sola las inmersiones de `Mis inmersiones/datos/cuaderno.js` (`window.CUADERNO`, formato «libro-equipo-b3e») al abrir la ficha, igual que las del reloj, pedido por el autor el 08/12/2026 para pasar el cuaderno de papel sin importarlo a mano. No se repiten (misma fecha, hora y punto) y las que se borren a mano no vuelven (`lib.cuadernoVisto`). «Sincronizar» las lleva a los demás dispositivos.",
+    "«Importar equipo (archivo)» usa la misma función (`importarDiario`)."
   ]
 }
