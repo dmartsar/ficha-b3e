@@ -1,7 +1,11 @@
 {
-  "version": "1.62.1",
-  "fecha": "2026-12-07",
+  "version": "1.62.2",
+  "fecha": "2026-12-08",
   "notas": [
-    "Google Drive: con el permiso `drive.file` la app solo puede reescribir archivos que creó ella. Si la copia con el nombre de este dispositivo la había subido otro programa, el `PATCH` devolvía 403 y la sincronización fallaba (visto en el móvil del autor el 07/12/2026). Ahora, con 403 o 404, crea una copia nueva y guarda su id. El aviso de error incluye el código de Google."
+    "Sincronizar ya no pierde inmersiones ni documentos (aviso del autor el 08/12/2026: «me faltan inmersiones y no se graban bien los documentos»). Fallos corregidos en `fusionarFicha` y en la unión:",
+    "Borrar un duplicado (misma inmersión .fit o misma titulación por número) se llevaba también la que se conservaba, y con la titulación su PDF y su foto. Ahora lo borrado se respeta por id; por clave solo si en la otra copia no queda ninguna viva.",
+    "Dos inmersiones del mismo día y punto sin hora ni .fit (o dos apuntes de mantenimiento iguales) se fundían en una. Ahora se emparejan una a una.",
+    "Si la ficha dice que una titulación tiene PDF o foto pero el archivo no está guardado en ese navegador, se trae de la copia.",
+    "Las uniones van de una en una y se calculan sobre la ficha tal como está al terminar de copiar los archivos: lo que entra mientras tanto (inmersiones del reloj, un documento que se está guardando, una segunda sincronización) ya no se pisa."
   ]
 }
