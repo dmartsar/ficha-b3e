@@ -1,7 +1,8 @@
 {
-  "version": "1.66.1",
+  "version": "1.66.2",
   "fecha": "2026-12-10",
   "notas": [
-    "Avisos de la ficha: sin licencia federativa apuntada ya no sale «FALTA · sin fecha». La licencia no es obligatoria; el RD 550/2020 (art. 18.4) exige seguro de accidentes y de responsabilidad civil. Si el seguro lo cubre, sale en verde; si no, sigue en «FALTA». Aviso del autor el 10/12/2026 (no está federado)."
+    "La pizarra local busca `Mis inmersiones/datos` (reloj, cuaderno y documentos) junto a ella y, si no está, en Descargas del mismo usuario de Windows. El autor abría la copia de respaldo del Escritorio («Pizarra B3E (copia para Drive)») y ahí no entraban documentos ni inmersiones (aviso del 10/12/2026). La ruta se calcula al abrir; no se escribe en el código.",
+    "Esa copia de respaldo avisa de que es la de respaldo y enlaza la de Descargas."
   ]
 }
