@@ -1,11 +1,9 @@
 {
-  "version": "1.65.0",
+  "version": "1.66.0",
   "fecha": "2026-12-10",
   "notas": [
-    "Sincronización sin pulsar nada al abrir la ficha, en todos los dispositivos (pedido por el autor el 10/12/2026: «cada vez que abro una interfaz, falta algo»). Hasta ahora, al abrir la ficha solo se sincronizaba si el navegador recordaba el permiso de la carpeta o el acceso a Google, y no lo recuerda al cerrarse: había que pulsar «Sincronizar». Ahora el clic de «Abrir» pide en el momento el permiso de la carpeta (PC) o renueva el acceso a Google Drive sin volver a elegir cuenta (app), y la sincronización sigue sola.",
-    "Con la ficha abierta, al volver a la pizarra y cada 5 minutos se traen los cambios de los otros dispositivos.",
-    "La pizarra avisa, mientras no hay ninguna ventana de la ficha abierta en un dispositivo que sincroniza, de que puede faltar lo último de los otros, con un botón «Abrir mi ficha».",
-    "Google Identity Services se carga al arrancar solo si en ese dispositivo ya se conectó Drive (antes, solo al pulsar el botón); mismo servicio y permisos que en la 1.58.0.",
-    "Prueba nueva `tests/flujo.test.mjs`: PC de Windows con carpeta de Drive, móvil y Linux con Drive; el segundo día basta con el PIN para que los tres tengan lo mismo."
+    "La pizarra del ordenador añade sola los documentos de `Mis inmersiones/datos/documentos.js` (`window.DOCUMENTOS`, tipo «documentos-b3e»: seguro, reconocimiento médico, licencia o titulaciones, en PDF o foto) al abrir la ficha, pedido por el autor el 10/12/2026 («falta documentación en la pizarra»). Se guardan cifrados como los subidos a mano, se reconocen igual (y con `datos` cuando el archivo no se puede leer, como una foto), rellenan seguro y reconocimiento de la ficha, no se repiten y los que se quiten no vuelven (`docsVistos`). «Sincronizar» los lleva a los demás dispositivos. Es un archivo del usuario: no va al repositorio.",
+    "Sincronizar junta también `docsVistos` y `lib.cuadernoVisto` de las dos copias, para que lo quitado a mano no vuelva tras sincronizar.",
+    "Prueba nueva `tests/documentos.test.mjs` (datos sintéticos)."
   ]
 }
