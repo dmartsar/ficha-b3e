@@ -1,9 +1,7 @@
 {
-  "version": "1.66.0",
+  "version": "1.66.1",
   "fecha": "2026-12-10",
   "notas": [
-    "La pizarra del ordenador añade sola los documentos de `Mis inmersiones/datos/documentos.js` (`window.DOCUMENTOS`, tipo «documentos-b3e»: seguro, reconocimiento médico, licencia o titulaciones, en PDF o foto) al abrir la ficha, pedido por el autor el 10/12/2026 («falta documentación en la pizarra»). Se guardan cifrados como los subidos a mano, se reconocen igual (y con `datos` cuando el archivo no se puede leer, como una foto), rellenan seguro y reconocimiento de la ficha, no se repiten y los que se quiten no vuelven (`docsVistos`). «Sincronizar» los lleva a los demás dispositivos. Es un archivo del usuario: no va al repositorio.",
-    "Sincronizar junta también `docsVistos` y `lib.cuadernoVisto` de las dos copias, para que lo quitado a mano no vuelva tras sincronizar.",
-    "Prueba nueva `tests/documentos.test.mjs` (datos sintéticos)."
+    "Avisos de la ficha: sin licencia federativa apuntada ya no sale «FALTA · sin fecha». La licencia no es obligatoria; el RD 550/2020 (art. 18.4) exige seguro de accidentes y de responsabilidad civil. Si el seguro lo cubre, sale en verde; si no, sigue en «FALTA». Aviso del autor el 10/12/2026 (no está federado)."
   ]
 }
